@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "samathi101": {
+      "type": "sse",
+      "url": "http://localhost:3001/sse"
+    }
+  }
+}

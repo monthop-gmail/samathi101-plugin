@@ -1,0 +1,10 @@
+services:
+  mcp-server:
+    build: .
+    container_name: samathi101-mcp
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - HOST=0.0.0.0
+    restart: unless-stopped
